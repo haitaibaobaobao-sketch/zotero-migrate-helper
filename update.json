@@ -3,12 +3,12 @@
     "zotero-migrate-helper@haitaibaobaobao-sketch.github.io": {
       "updates": [
         {
-          "version": "1.0.1",
-          "update_link": "https://github.com/haitaibaobaobao-sketch/zotero-migrate-helper/releases/download/v1.0.1/zotero-migrate-helper-1.0.1.xpi",
+          "version": "1.0.2",
+          "update_link": "https://github.com/haitaibaobaobao-sketch/zotero-migrate-helper/releases/download/v1.0.2/zotero-migrate-helper-1.0.2.xpi",
           "applications": {
             "zotero": {
               "strict_min_version": "7.0",
-              "strict_max_version": "10.*"
+              "strict_max_version": "11.*"
             }
           }
         }

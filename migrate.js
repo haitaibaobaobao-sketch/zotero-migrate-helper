@@ -1,4 +1,4 @@
-// 文献迁移助手 v1.0.1
+// 文献迁移助手 v1.0.2
 // 把 EndNote / 小绿鲸 / NoteExpress / Mendeley 等导出的文献文件（EndNote XML、RIS、BibTeX 等）
 // 批量导入 Zotero：一次选多个文件，自动识别格式，导完报数。
 // 作者：小猫Lolita日记
