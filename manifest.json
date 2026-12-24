@@ -1,0 +1,20 @@
+{
+	"manifest_version": 2,
+	"name": "文献迁移助手",
+	"version": "1.0.1",
+	"description": "把 EndNote / 小绿鲸 / NoteExpress / Mendeley 等导出的文献文件（EndNote XML、RIS、BibTeX 等）批量导入 Zotero，自动识别格式，一次可拖多个文件。",
+	"homepage_url": "https://github.com/haitaibaobaobao-sketch/zotero-migrate-helper",
+	"author": "小猫Lolita日记",
+	"icons": {
+		"48": "icon.png",
+		"96": "icon.png"
+	},
+	"applications": {
+		"zotero": {
+			"id": "zotero-migrate-helper@haitaibaobaobao-sketch.github.io",
+			"update_url": "https://raw.githubusercontent.com/haitaibaobaobao-sketch/zotero-migrate-helper/main/update.json",
+			"strict_min_version": "7.0",
+			"strict_max_version": "10.*"
+		}
+	}
+}
